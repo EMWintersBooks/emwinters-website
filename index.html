@@ -5,18 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>E.M. Winters — Contemporary Romance</title>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1V7PWX4W0E"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1V7PWX4W0E');
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="E.M. Winters — Contemporary Romance">
+<meta property="og:description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming soon.">
+<meta property="og:url" content="https://emwintersbooks.com/">
+<meta property="og:image" content="https://emwintersbooks.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emwintersbooks.com/">
 <style>
+  @font-face{font-family:'Fraunces';src:url(fonts/fraunces-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Fraunces';src:url(fonts/fraunces-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap;}
+  @font-face{font-family:'Space Mono';src:url(fonts/space-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Space Mono';src:url(fonts/space-mono-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Inter';src:url(fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Inter';src:url(fonts/inter-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap;}
   :root{
     --ink:#0e1a2b;
     --midnight:#16233a;
@@ -66,7 +70,7 @@
 
   /* ---------- HERO ---------- */
   .hero{
-    min-height:92vh;
+    min-height:62vh;
     display:flex;
     flex-direction:column;
     align-items:center;
@@ -99,26 +103,27 @@
     margin-bottom:2.4rem;
   }
 
-  .scroll-cue{
-    width:1px;
-    height:44px;
-    background:linear-gradient(180deg, var(--gold), transparent);
-    position:relative;
+
+  .cta{
+    display:inline-block;
+    background:var(--wine);
+    color:var(--paper);
+    text-decoration:none;
+    padding:0.95rem 2rem;
+    font-family:'Space Mono', monospace;
+    font-size:0.78rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    border-radius:3px;
+    transition:background 0.2s ease;
   }
-  .scroll-cue::after{
-    content:'';
-    position:absolute;
-    bottom:0; left:50%;
-    transform:translateX(-50%);
-    width:5px; height:5px;
-    border-radius:50%;
-    background:var(--gold);
-  }
+  .cta:hover{background:var(--wine-light);}
+  a:focus-visible, input:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
 
   /* ---------- BOOK SECTIONS ---------- */
   .book{
     position:relative;
-    padding:8vh 6vw;
+    padding:calc(8vh + 24px) 6vw 8vh;
     display:grid;
     grid-template-columns:minmax(220px, 320px) 1fr;
     gap:5vw;
@@ -150,7 +155,7 @@
   /* ticket-stub "coming soon" badge — nods to the trains in both stories */
   .ticket{
     position:absolute;
-    top:-14px;
+    top:-42px;
     right:-28px;
     background:var(--paper);
     color:var(--ink);
@@ -192,6 +197,7 @@
     margin-bottom:1.1rem;
   }
 
+  .book-copy p.hook + p.hook{margin-top:0.9rem;}
   .book-copy p.hook{
     font-size:clamp(1.05rem, 1.8vw, 1.3rem);
     max-width:52ch;
@@ -240,52 +246,29 @@
     font-size:0.98rem;
   }
 
-  #mc_embed_signup{background:transparent; clear:left; width:100%; font-family:'Inter', sans-serif;}
-  #mc_embed_signup form{padding:0;}
-  #mc_embed_signup h2{display:none;}
-  #mc_embed_signup .indicates-required{display:none;}
-  #mc_embed_signup_scroll{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    gap:1rem;
-  }
-  .mc-field-group{width:100%; max-width:420px;}
-  .mc-field-group label{display:none;}
-  #mce-EMAIL{
-    width:100%;
+  .kit{display:flex; flex-direction:column; align-items:center; gap:1rem;}
+  .kit label{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);}
+  .kit input{
+    width:100%; max-width:420px;
     padding:0.95rem 1.2rem;
     border:1px solid rgba(244,236,218,0.3);
     background:rgba(244,236,218,0.06);
     color:var(--paper);
     border-radius:3px;
-    font-size:1rem;
-    font-family:'Inter', sans-serif;
+    font:400 1rem 'Inter', sans-serif;
   }
-  #mce-EMAIL::placeholder{color:rgba(244,236,218,0.45);}
-  #mce-EMAIL:focus{outline:none; border-color:var(--gold);}
-
-  .optionalParent{width:100%; display:flex; justify-content:center;}
-  #mc-embedded-subscribe{
-    background:var(--wine);
-    color:var(--paper);
-    border:none;
-    padding:0.95rem 2.2rem;
-    font-family:'Space Mono', monospace;
-    font-size:0.78rem;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    border-radius:3px;
-    cursor:pointer;
+  .kit input::placeholder{color:rgba(244,236,218,0.6);}
+  .kit button{
+    background:var(--wine); color:var(--paper); border:none; border-radius:3px;
+    padding:0.95rem 2.2rem; cursor:pointer;
+    font:400 0.78rem 'Space Mono', monospace; letter-spacing:0.14em; text-transform:uppercase;
     transition:background 0.2s ease;
   }
-  #mc-embedded-subscribe:hover{background:var(--wine-light);}
-
-  #mce-responses{max-width:420px; margin:0.6rem auto 0; font-size:0.85rem;}
-  #mce-error-response{color:#e08a8a;}
-  #mce-success-response{color:var(--gold);}
-
-  .refferal_badge{opacity:0.35; margin-top:1.6rem;}
+  .kit button:hover{background:var(--wine-light);}
+  .kit button:disabled{opacity:0.6; cursor:default;}
+  .kit .status:empty{display:none;}
+  .kit .status{color:var(--gold); max-width:44ch;}
+  .consent{font-size:0.82rem; color:rgba(244,236,218,0.7); max-width:44ch;}
 
   footer.credit{
     text-align:center;
@@ -294,14 +277,34 @@
     font-family:'Space Mono', monospace;
     font-size:0.7rem;
     letter-spacing:0.08em;
-    color:rgba(244,236,218,0.35);
+    color:rgba(244,236,218,0.65);
+    line-height:2;
   }
 
   @media (max-width:760px){
     .book{grid-template-columns:1fr; text-align:center;}
-    .book-copy p.hook{margin:0 auto;}
+    .book-copy p.hook{margin-left:auto; margin-right:auto;}
     .cover-wrap{max-width:260px;}
-    .ticket{right:6px;}
+    .ticket{right:-14px;}
+  }
+
+  @media (max-width:760px){
+    .hero{min-height:0; padding:3.2rem 1.5rem 3rem;}
+    .hero .eyebrow{margin-bottom:0.9rem;}
+    .hero h1{margin-bottom:0.8rem;}
+    .hero p.hook{font-size:1.25rem; margin-bottom:1.6rem;}
+    .book{padding:4.4rem 1.5rem 3rem; gap:1.8rem;}
+    .cover-wrap{max-width:230px;}
+    .book-copy h2{line-height:1.15;}
+    .book-copy p.hook{font-size:1.25rem; line-height:1.45;}
+    .book-copy .eyebrow{display:block; color:#ecc27a;}
+    .about, .signup{padding:3.5rem 1.5rem;}
+    .about .eyebrow, .signup .eyebrow{display:block;}
+    .cta, .kit button{min-height:48px; font-size:0.85rem;}
+    .kit button{width:100%; max-width:420px;}
+    .consent{font-size:0.88rem;}
+    .consent a, footer.credit a{display:inline-block; padding:0.35rem 0;}
+    footer.credit{font-size:0.78rem;}
   }
 
   @media (prefers-reduced-motion: reduce){
@@ -315,7 +318,7 @@
     <span class="eyebrow">Contemporary Romance</span>
     <h1>E.M. Winters</h1>
     <p class="hook">Stories about ambition, mistakes, and the people worth turning back for.</p>
-    <div class="scroll-cue"></div>
+    <a class="cta" href="#signup">Get book news</a>
   </section>
 
   <section class="book london">
@@ -329,7 +332,8 @@
     <div class="book-copy">
       <span class="eyebrow">London · Office Romance</span>
       <h2>Colleagues with Benefits</h2>
-      <p class="hook">She swore off office romance. He's SVP on another team entirely — and the man she's been watching on the train for months. One rule: colleagues, with benefits. No feelings. It was never going to be that simple.</p>
+      <p class="hook">Nine months on the same morning train. Not one word. Then Bea starts a new job, and he works there. His opening line: “You smell really good.”</p>
+      <p class="hook">She swore off office romance. So they agree on one rule: colleagues, with benefits. No feelings. It was never going to be that simple.</p>
     </div>
   </section>
 
@@ -356,52 +360,39 @@
   <section class="signup" id="signup">
     <span class="eyebrow">Stay in the loop</span>
     <h2>Be the first to know</h2>
-    <p class="sub">No spam — just a note the moment a release date is set.</p>
+    <p class="sub">Release dates, bonus scenes and occasional book news from E.M. Winters. No spam, and you can unsubscribe anytime.</p>
 
-    <div id="mc_embed_shell">
-      <div id="mc_embed_signup">
-        <form action="https://gmail.us11.list-manage.com/subscribe/post?u=510ca92348294a2130158f17f&amp;id=3687d91ecc&amp;f_id=001e17e1f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank">
-          <div id="mc_embed_signup_scroll">
-            <div class="indicates-required"><span class="asterisk">*</span> indicates required</div>
-            <div class="mc-field-group">
-              <label for="mce-EMAIL">Email Address <span class="asterisk">*</span></label>
-              <input type="email" name="EMAIL" class="required email" id="mce-EMAIL" required placeholder="you@email.com" value="">
-            </div>
-            <div id="mce-responses" class="clear foot">
-              <div class="response" id="mce-error-response" style="display: none;"></div>
-              <div class="response" id="mce-success-response" style="display: none;"></div>
-            </div>
-            <div style="position: absolute; left: -5000px;" aria-hidden="true">
-              <input type="text" name="b_510ca92348294a2130158f17f_3687d91ecc" tabindex="-1" value="">
-            </div>
-            <div class="optionalParent">
-              <div class="clear foot">
-                <input type="submit" name="subscribe" id="mc-embedded-subscribe" class="button" value="Notify Me">
-              </div>
-            </div>
-          </div>
-        </form>
-      </div>
-    </div>
+    <form id="kit-form" class="kit" action="https://app.kit.com/forms/10375956/subscriptions" method="post">
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email_address" required autocomplete="email" placeholder="you@email.com">
+      <button type="submit">Sign me up</button>
+      <p class="status" id="kit-status" role="status" aria-live="polite"></p>
+      <p class="consent">By signing up you agree to receive these emails. How your address is handled: <a href="privacy.html">privacy policy</a>.</p>
+      <p class="consent"><a href="https://kit.com" rel="nofollow noopener" target="_blank">Built with Kit</a></p>
+    </form>
   </section>
 
-  <footer class="credit">© E.M. Winters — All rights reserved</footer>
+  <footer class="credit"><a href="mailto:hello@emwintersbooks.com">hello@emwintersbooks.com</a> · <a href="privacy.html">Privacy policy</a><br>© E.M. Winters. All rights reserved</footer>
 
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
   <script>
-    (function($) {
-      window.fnames = new Array(); window.ftypes = new Array();
-      fnames[0]='EMAIL'; ftypes[0]='email';
-      fnames[1]='FNAME'; ftypes[1]='text';
-      fnames[2]='LNAME'; ftypes[2]='text';
-      fnames[3]='ADDRESS'; ftypes[3]='address';
-      fnames[4]='PHONE'; ftypes[4]='phone';
-      fnames[5]='BIRTHDAY'; ftypes[5]='birthday';
-      fnames[6]='COMPANY'; ftypes[6]='text';
-    }(jQuery));
-    var $mcj = jQuery.noConflict(true);
+    (function(){
+      var f=document.getElementById('kit-form'), s=document.getElementById('kit-status'), b=f.querySelector('button');
+      f.addEventListener('submit', function(e){
+        if(!window.fetch) return;
+        e.preventDefault(); b.disabled=true; s.textContent='One moment…';
+        fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+          .then(function(r){return r.json();})
+          .then(function(d){
+            if(d.status==='success'){
+              f.reset(); b.disabled=false;
+              s.textContent="Almost there. Check your inbox and click the button to confirm. If you can't see it, have a look in spam.";
+            } else if(d.errors){
+              b.disabled=false; s.textContent='That did not work. Please check the address and try again.';
+            } else { f.submit(); }
+          })
+          .catch(function(){ f.submit(); });
+      });
+    })();
   </script>
-
 </body>
 </html>
