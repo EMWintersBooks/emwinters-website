@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>E.M. Winters — Contemporary Romance</title>
 
-<meta name="description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming soon.">
+<meta name="description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming in 2027.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="E.M. Winters — Contemporary Romance">
-<meta property="og:description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming soon.">
+<meta property="og:description" content="Contemporary romance by E.M. Winters. Colleagues with Benefits, a London office romance, is coming in 2027.">
 <meta property="og:url" content="https://emwintersbooks.com/">
 <meta property="og:image" content="https://emwintersbooks.com/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -186,8 +186,11 @@
     border-radius:50%;
     background:var(--ink);
   }
-  .ticket .line1{display:block; font-weight:700; letter-spacing:0.16em;}
+  a.ticket{text-decoration:none; transition:transform 0.2s ease;}
+  a.ticket:hover, a.ticket:focus-visible{transform:rotate(3deg) scale(1.04);}
+    .ticket .line1{display:block; font-weight:700; letter-spacing:0.16em;}
   .ticket .line2{display:block; opacity:0.55; font-size:0.6rem; margin-top:2px;}
+  a.ticket .line2{opacity:0.85;}
 
   .book-copy .eyebrow{margin-bottom:0.9rem;}
 
@@ -324,10 +327,10 @@
   <section class="book london">
     <div class="cover-wrap">
       <img src="colleagues-with-benefits.jpg" alt="Colleagues with Benefits book cover">
-      <div class="ticket">
-        <span class="line1">Coming Soon</span>
-        <span class="line2">Boarding — TBA</span>
-      </div>
+      <a class="ticket" href="#signup">
+        <span class="line1">Coming 2027</span>
+        <span class="line2">Boarding call by email</span>
+      </a>
     </div>
     <div class="book-copy">
       <span class="eyebrow">London · Office Romance</span>
